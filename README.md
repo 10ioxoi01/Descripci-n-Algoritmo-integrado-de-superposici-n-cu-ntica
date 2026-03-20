@@ -1,0 +1,1 @@
+# Descripci-n-Algoritmo-integrado-de-superposici-n-cu-ntica
